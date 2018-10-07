@@ -22,6 +22,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
 + `/stocks/:symbol`
   + `StockGraph`
-  + `StockInfo`
-  + `StockBuyForm`
-  + `StockSellForm`
+  + `StockSidebar`
+    + `StockInfo`
+    + `StockForms`
+      + `StockBuyForm`
+      + `StockSellForm`
