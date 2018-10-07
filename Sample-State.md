@@ -49,6 +49,15 @@
         shares: 20
       }
     },
+    stocks: {
+      aapl: {
+        price: 224.29,
+        charts: {
+          '1y': { /* API response */ },
+          '5y': { /* API response */ }
+        }
+      }
+    },
     watches: {
       1: {
         userId: 1,
