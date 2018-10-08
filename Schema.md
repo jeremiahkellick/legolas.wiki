@@ -15,7 +15,7 @@ column name              | data type | details
 column name              | data type | details
 -------------------------|-----------|-------------------------------
 `user_id`                | integer   | not null, indexed, foreign key
-`company_symbol`         | string    | not null, indexed
+`symbol`         | string    | not null, indexed
 `shares`                 | integer   | not null
 `time`                   | datetime  | not null, indexed
 
@@ -23,4 +23,4 @@ column name              | data type | details
 column name              | data type | details
 -------------------------|-----------|-------------------------------
 `user_id`                | integer   | not null, indexed, foreign key
-`company_symbol`         | string    | not null, indexed
+`symbol`         | string    | not null, indexed

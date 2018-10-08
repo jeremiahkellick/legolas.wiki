@@ -17,36 +17,27 @@
         balanceCents: 100000000000
       }
     },
-    portfolios: {
+    transactions: {
       1: {
         id: 1,
         userId: 2,
-        startTime: '2017-05-01T07:00:00.000Z'
+        symbol: 'AAPL',
+        shares: 10,
+        time: '2017-05-01T07:00:00.000Z'
       },
       2: {
         id: 2,
         userId: 2,
-        startTime: '2018-10-04T05:57:18.925Z'
-      }
-    },
-    shareOwnerships: {
-      1: {
-        id: 1,
-        portfolioId: 1,
-        companySymbol: 'AAPL',
-        shares: 10
-      },
-      2: {
-        id: 2,
-        portfolioId: 2,
-        companySymbol: 'AAPL',
-        shares: 10
+        symbol: GOOG,
+        shares: 20
+        time: '2018-10-04T05:57:18.925Z'
       },
       3: {
         id: 3,
-        portfolioId: 2,
-        companySymbol: GOOG,
-        shares: 20
+        userId: 2,
+        symbol: AAPL,
+        shares: -5
+        time: '2018-10-04T05:57:18.925Z'
       }
     },
     stocks: {
@@ -61,11 +52,11 @@
     watches: {
       1: {
         userId: 1,
-        companySymbol: 'AAPL'
+        symbol: 'AAPL'
       },
       2: {
         userId: 1,
-        companySymbol: 'GOOG'
+        symbol: 'GOOG'
       }
     }
   },
