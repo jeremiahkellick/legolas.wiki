@@ -3,6 +3,7 @@
 ## `users`
 column name              | data type | details
 -------------------------|-----------|--------------------------------------
+`id`                     | integer   | not null, primary key
 `email`                  | string    | not null, default "", indexed, unique
 `first_name`             | string    | not null
 `last_name`              | string    | not null
@@ -16,17 +17,38 @@ column name              | data type | details
 `confirmed_at`           | datetime  |
 `confirmation_sent_at`   | datetime  |
 `unconfirmed_email`      | string    |
+`created_at`             | datetime  | not null
+`updated_at`             | datetime  | not null
+
++ index on `:email, unique: true`
++ index on `:reset_password_token, unique: true`
++ index on `:confirmation_token, unique: true`
 
 ## `transactions`
 column name              | data type | details
 -------------------------|-----------|--------------------------------------
+`id`                     | integer   | not null, primary key
 `user_id`                | integer   | not null, indexed, foreign key
-`symbol`         | string    | not null, indexed
+`symbol`                 | string    | not null, indexed
 `shares`                 | integer   | not null
 `time`                   | datetime  | not null, indexed
+`created_at`             | datetime  | not null
+`updated_at`             | datetime  | not null
+
++ `user_id` references `users`
++ index on `:user_id`
++ index on `[:symbol, :time]`
++ index on `:time`
 
 ## `watches`
 column name              | data type | details
 -------------------------|-----------|--------------------------------------
+`id`                     | integer   | not null, primary key
 `user_id`                | integer   | not null, indexed, foreign key
-`symbol`         | string    | not null, indexed
+`symbol`                 | string    | not null, indexed
+`created_at`             | datetime  | not null
+`updated_at`             | datetime  | not null
+
++ `user_id` references `users`
++ index on `:user_id`
++ index on `:symbol`
