@@ -1,5 +1,7 @@
-# Legolas Design Documents
+Welcome to the Legolas wiki!
 
+# Legolas Design Documents
+[Legolas Live]()
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
