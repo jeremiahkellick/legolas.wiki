@@ -1,7 +1,7 @@
 Welcome to the Legolas wiki!
 
 # Legolas Design Documents
-[Legolas Live]()
+[Legolas Live](https://legolas-robinhood-clone.herokuapp.com)
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
